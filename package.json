@@ -2,7 +2,7 @@
   "name": "dex-dashboard",
   "version": "0.1.0",
   "private": true,
-  "proxy": "https://github.com/Armidess/Dex-DashBoard-Frontend.git",
+  "proxy": "https://dex-dash-board-backend.vercel.app",
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.8.0",
