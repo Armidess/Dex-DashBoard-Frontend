@@ -30,7 +30,8 @@ const handleSubmit = async (e) => {
   setLoading(true);
 
   try {
-    const response = await fetch(`/api/token/${chain.toLowerCase()}/${contractAddress}`);
+    const url = `https://dex-dash-board-backend.vercel.app/api/token/${chain.toLowerCase()}/${contractAddress}`
+    const response = await fetch(url);
     if (!response.ok) {
       throw new Error('Failed to fetch data');
     }
